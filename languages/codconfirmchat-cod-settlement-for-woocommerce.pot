@@ -1,0 +1,607 @@
+# Copyright (C) 2026 codconfirmchat
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-11T08:50:30+00:00\n"
+"Project-Id-Version: CodConfirmChat COD Settlement for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/codconfirmchat-cod-settlement-for-woocommerce\n"
+"X-Domain: codconfirmchat-cod-settlement-for-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: codconfirmchat-cod-settlement-for-woocommerce.php:3
+msgid "CodConfirmChat COD Settlement for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: codconfirmchat-cod-settlement-for-woocommerce.php:4
+msgid "Import the cash-on-delivery payout report from your courier and see what was collected, what the courier kept, what came back, and the real profit per order and per governorate."
+msgstr ""
+
+#. Author of the plugin
+#: codconfirmchat-cod-settlement-for-woocommerce.php:9
+msgid "codconfirmchat"
+msgstr ""
+
+#: codconfirmchat-cod-settlement-for-woocommerce.php:38
+msgid "COD Settlement needs WooCommerce to be active."
+msgstr ""
+
+#: includes/class-cods-admin.php:23
+#: includes/class-cods-admin.php:24
+#: includes/class-cods-admin.php:320
+msgid "COD Settlement"
+msgstr ""
+
+#: includes/class-cods-admin.php:91
+#: includes/class-cods-admin.php:124
+#: includes/class-cods-admin.php:165
+#: includes/class-cods-admin.php:217
+#: includes/class-cods-admin.php:266
+#: includes/class-cods-admin.php:282
+#: includes/class-cods-admin.php:306
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-cods-admin.php:240
+msgid "Linked by hand."
+msgstr ""
+
+#: includes/class-cods-admin.php:311
+msgid "Import a report"
+msgstr ""
+
+#: includes/class-cods-admin.php:312
+msgid "Needs a match"
+msgstr ""
+
+#: includes/class-cods-admin.php:313
+msgid "Report"
+msgstr ""
+
+#: includes/class-cods-admin.php:314
+msgid "Settings"
+msgstr ""
+
+#: includes/class-cods-admin.php:361
+msgid "No file arrived. Choose the report file and try again."
+msgstr ""
+
+#: includes/class-cods-admin.php:362
+msgid "That file is larger than 5 MB. Split it and import in parts."
+msgstr ""
+
+#: includes/class-cods-admin.php:363
+#: includes/class-cods-admin.php:449
+msgid "The uploaded file is no longer there. Upload it again."
+msgstr ""
+
+#: includes/class-cods-admin.php:364
+msgid "That file could not be read as a table."
+msgstr ""
+
+#: includes/class-cods-admin.php:365
+msgid "That order was not found, so nothing was linked."
+msgstr ""
+
+#: includes/class-cods-admin.php:366
+msgid "Line linked to the order and the order was updated."
+msgstr ""
+
+#: includes/class-cods-admin.php:367
+msgid "That import was removed."
+msgstr ""
+
+#: includes/class-cods-admin.php:368
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-cods-admin.php:403
+msgid "Import the payout report from your courier"
+msgstr ""
+
+#: includes/class-cods-admin.php:405
+msgid "Export the report your courier sends you, usually a CSV or Excel file, and upload it here. Nothing is written until you have seen the preview."
+msgstr ""
+
+#: includes/class-cods-admin.php:412
+msgid "Report file"
+msgstr ""
+
+#: includes/class-cods-admin.php:415
+msgid "CSV or tab separated. Up to 5 MB."
+msgstr ""
+
+#: includes/class-cods-admin.php:419
+#: includes/class-cods-admin.php:646
+#: includes/class-cods-admin.php:688
+#: includes/class-cods-admin.php:795
+msgid "Courier"
+msgstr ""
+
+#: includes/class-cods-admin.php:421
+msgid "For example the name on the report"
+msgstr ""
+
+#: includes/class-cods-admin.php:422
+msgid "Only a label for you. This plugin does not connect to any courier; you import the file they give you."
+msgstr ""
+
+#: includes/class-cods-admin.php:426
+msgid "Dates in the file"
+msgstr ""
+
+#: includes/class-cods-admin.php:428
+msgid "Day first (31/12/2026)"
+msgstr ""
+
+#: includes/class-cods-admin.php:429
+msgid "Month first (12/31/2026)"
+msgstr ""
+
+#: includes/class-cods-admin.php:430
+msgid "Only matters when a date could be read either way."
+msgstr ""
+
+#: includes/class-cods-admin.php:434
+msgid "Read the file"
+msgstr ""
+
+#: includes/class-cods-admin.php:464
+msgid "Which column is which?"
+msgstr ""
+
+#. translators: 1: number of rows, 2: delimiter name.
+#: includes/class-cods-admin.php:469
+#, php-format
+msgid "%1$d rows found. The guesses below come from the column names; change any that are wrong."
+msgstr ""
+
+#: includes/class-cods-admin.php:504
+msgid "Not in this file"
+msgstr ""
+
+#. translators: %d: column number.
+#: includes/class-cods-admin.php:507
+#, php-format
+msgid "Column %d"
+msgstr ""
+
+#: includes/class-cods-admin.php:515
+msgid "Preview the match"
+msgstr ""
+
+#: includes/class-cods-admin.php:529
+msgid "The preview expired. Upload the file again."
+msgstr ""
+
+#: includes/class-cods-admin.php:536
+msgid "Check the match before importing"
+msgstr ""
+
+#: includes/class-cods-admin.php:538
+#: includes/class-cods-admin.php:905
+msgid "Matched"
+msgstr ""
+
+#: includes/class-cods-admin.php:539
+msgid "Amount does not match"
+msgstr ""
+
+#: includes/class-cods-admin.php:540
+#: includes/class-cods-admin.php:911
+msgid "Order not found"
+msgstr ""
+
+#: includes/class-cods-admin.php:546
+msgid "Order"
+msgstr ""
+
+#: includes/class-cods-admin.php:547
+#: includes/class-cods-admin.php:690
+msgid "Tracking"
+msgstr ""
+
+#: includes/class-cods-admin.php:548
+#: includes/class-cods-admin.php:691
+msgid "Status"
+msgstr ""
+
+#: includes/class-cods-admin.php:549
+#: includes/class-cods-admin.php:692
+#: includes/class-cods-admin.php:821
+#: includes/class-cods-plugin.php:217
+msgid "Collected"
+msgstr ""
+
+#: includes/class-cods-admin.php:550
+msgid "Fee"
+msgstr ""
+
+#: includes/class-cods-admin.php:551
+msgid "Date"
+msgstr ""
+
+#: includes/class-cods-admin.php:552
+msgid "Match"
+msgstr ""
+
+#. translators: %d: number of lines.
+#: includes/class-cods-admin.php:579
+#, php-format
+msgid "Showing the first 25 of %d lines."
+msgstr ""
+
+#: includes/class-cods-admin.php:591
+msgid "Import these lines"
+msgstr ""
+
+#: includes/class-cods-admin.php:592
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-cods-admin.php:594
+msgid "Lines whose order was not found are kept so you can match them by hand. Nothing is deleted."
+msgstr ""
+
+#: includes/class-cods-admin.php:611
+#: includes/class-cods-admin.php:645
+msgid "Imported"
+msgstr ""
+
+#. translators: %d: count.
+#: includes/class-cods-admin.php:613
+#, php-format
+msgid "%d lines saved."
+msgstr ""
+
+#. translators: %d: count.
+#: includes/class-cods-admin.php:614
+#, php-format
+msgid "%d matched an order and updated it."
+msgstr ""
+
+#. translators: %d: count.
+#: includes/class-cods-admin.php:615
+#, php-format
+msgid "%d matched but the amount differs from the order total."
+msgstr ""
+
+#. translators: %d: count.
+#: includes/class-cods-admin.php:616
+#, php-format
+msgid "%d could not be matched to an order."
+msgstr ""
+
+#. translators: %d: count.
+#: includes/class-cods-admin.php:618
+#, php-format
+msgid "%d were already imported earlier and were skipped."
+msgstr ""
+
+#: includes/class-cods-admin.php:622
+msgid "See the report"
+msgstr ""
+
+#: includes/class-cods-admin.php:624
+msgid "Fix the lines that need a match"
+msgstr ""
+
+#: includes/class-cods-admin.php:641
+msgid "Recent imports"
+msgstr ""
+
+#: includes/class-cods-admin.php:647
+msgid "Lines"
+msgstr ""
+
+#: includes/class-cods-admin.php:658
+msgid "Remove this import? The orders keep their notes."
+msgstr ""
+
+#: includes/class-cods-admin.php:662
+msgid "Remove"
+msgstr ""
+
+#: includes/class-cods-admin.php:680
+msgid "Lines that need a match"
+msgstr ""
+
+#: includes/class-cods-admin.php:681
+msgid "Either no order on this site carries that number, or the amount collected is not the order total. Type the order number to link it, and the order is updated the same way an automatic match would."
+msgstr ""
+
+#: includes/class-cods-admin.php:683
+msgid "Nothing waiting. Every imported line found its order."
+msgstr ""
+
+#: includes/class-cods-admin.php:689
+msgid "Order ref"
+msgstr ""
+
+#: includes/class-cods-admin.php:693
+msgid "Reason"
+msgstr ""
+
+#: includes/class-cods-admin.php:694
+msgid "Link to order"
+msgstr ""
+
+#: includes/class-cods-admin.php:711
+msgid "Order ID"
+msgstr ""
+
+#: includes/class-cods-admin.php:712
+msgid "Link"
+msgstr ""
+
+#: includes/class-cods-admin.php:748
+msgid "From"
+msgstr ""
+
+#: includes/class-cods-admin.php:750
+msgid "To"
+msgstr ""
+
+#: includes/class-cods-admin.php:752
+msgid "Show"
+msgstr ""
+
+#: includes/class-cods-admin.php:757
+msgid "Net cash"
+msgstr ""
+
+#. translators: 1: collected, 2: fees.
+#: includes/class-cods-admin.php:759
+#, php-format
+msgid "Collected %1$s, fees %2$s"
+msgstr ""
+
+#: includes/class-cods-admin.php:762
+#: includes/class-cods-admin.php:818
+#: includes/class-cods-importer.php:393
+msgid "Delivered"
+msgstr ""
+
+#. translators: %d: count.
+#: includes/class-cods-admin.php:764
+#, php-format
+msgid "of %d lines"
+msgstr ""
+
+#: includes/class-cods-admin.php:767
+#: includes/class-cods-importer.php:395
+msgid "Returned or refused"
+msgstr ""
+
+#. translators: %s: percentage.
+#: includes/class-cods-admin.php:769
+#, php-format
+msgid "%s%% of delivered and returned lines"
+msgstr ""
+
+#: includes/class-cods-admin.php:772
+msgid "Difference from order totals"
+msgstr ""
+
+#: includes/class-cods-admin.php:774
+msgid "collected against the order totals"
+msgstr ""
+
+#: includes/class-cods-admin.php:777
+msgid "Profit"
+msgstr ""
+
+#. translators: %d: count.
+#: includes/class-cods-admin.php:782
+#, php-format
+msgid "after item costs on %d lines"
+msgstr ""
+
+#: includes/class-cods-admin.php:784
+msgid "set a cost per item to see real profit"
+msgstr ""
+
+#: includes/class-cods-admin.php:791
+msgid "By governorate"
+msgstr ""
+
+#: includes/class-cods-admin.php:792
+msgid "Governorate"
+msgstr ""
+
+#: includes/class-cods-admin.php:794
+msgid "By courier"
+msgstr ""
+
+#: includes/class-cods-admin.php:809
+msgid "Nothing in this period."
+msgstr ""
+
+#: includes/class-cods-admin.php:817
+msgid "Payout lines"
+msgstr ""
+
+#: includes/class-cods-admin.php:819
+msgid "Returned"
+msgstr ""
+
+#: includes/class-cods-admin.php:820
+msgid "Return rate"
+msgstr ""
+
+#: includes/class-cods-admin.php:822
+msgid "Fees"
+msgstr ""
+
+#: includes/class-cods-admin.php:823
+msgid "Net"
+msgstr ""
+
+#: includes/class-cods-admin.php:829
+msgid "Not set"
+msgstr ""
+
+#: includes/class-cods-admin.php:856
+msgid "Amount tolerance"
+msgstr ""
+
+#: includes/class-cods-admin.php:859
+msgid "How far the collected amount may differ from the order total before the line is flagged."
+msgstr ""
+
+#: includes/class-cods-admin.php:863
+msgid "Delivered words"
+msgstr ""
+
+#: includes/class-cods-admin.php:866
+msgid "Comma separated, English or Arabic. A status containing one of these counts as delivered."
+msgstr ""
+
+#: includes/class-cods-admin.php:870
+msgid "Returned words"
+msgstr ""
+
+#: includes/class-cods-admin.php:873
+msgid "Checked before the delivered words, so a status like \"returned to sender\" counts as returned."
+msgstr ""
+
+#: includes/class-cods-admin.php:877
+msgid "Tracking number meta keys"
+msgstr ""
+
+#: includes/class-cods-admin.php:880
+msgid "Used only when the report has a tracking number and no order number. Leave the default unless your tracking plugin stores it elsewhere."
+msgstr ""
+
+#: includes/class-cods-admin.php:884
+msgid "Order notes"
+msgstr ""
+
+#: includes/class-cods-admin.php:886
+msgid "Add a note to the order for each settlement line"
+msgstr ""
+
+#: includes/class-cods-admin.php:907
+msgid "Amount differs"
+msgstr ""
+
+#: includes/class-cods-admin.php:909
+msgid "Linked by hand"
+msgstr ""
+
+#: includes/class-cods-importer.php:19
+msgid "Order number or reference"
+msgstr ""
+
+#: includes/class-cods-importer.php:20
+msgid "Tracking number (optional)"
+msgstr ""
+
+#: includes/class-cods-importer.php:21
+msgid "Amount collected"
+msgstr ""
+
+#: includes/class-cods-importer.php:22
+msgid "Courier fee (optional)"
+msgstr ""
+
+#: includes/class-cods-importer.php:23
+msgid "Delivery status (optional)"
+msgstr ""
+
+#: includes/class-cods-importer.php:24
+msgid "Date (optional)"
+msgstr ""
+
+#: includes/class-cods-importer.php:116
+msgid "The file could not be read."
+msgstr ""
+
+#: includes/class-cods-importer.php:122
+msgid "The file could not be opened."
+msgstr ""
+
+#: includes/class-cods-importer.php:129
+msgid "The file is empty."
+msgstr ""
+
+#: includes/class-cods-importer.php:147
+msgid "The first row could not be read as a header row."
+msgstr ""
+
+#: includes/class-cods-importer.php:171
+msgid "The file has a header row but no data rows."
+msgstr ""
+
+#: includes/class-cods-importer.php:397
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-cods-importer.php:429
+msgid "No amount could be read in the collected column."
+msgstr ""
+
+#: includes/class-cods-importer.php:438
+msgid "The row has neither an order number nor a tracking number."
+msgstr ""
+
+#. translators: %s: the reference from the file.
+#: includes/class-cods-importer.php:446
+#, php-format
+msgid "No order on this site matches \"%s\"."
+msgstr ""
+
+#. translators: 1: collected amount, 2: order total.
+#: includes/class-cods-importer.php:467
+#, php-format
+msgid "Collected %1$s but the order total is %2$s."
+msgstr ""
+
+#: includes/class-cods-plugin.php:139
+msgid "Cost per item"
+msgstr ""
+
+#: includes/class-cods-plugin.php:140
+msgid "What this item costs you, used to show real profit. Excluding tax and shipping."
+msgstr ""
+
+#: includes/class-cods-plugin.php:182
+msgid "COD settlement"
+msgstr ""
+
+#: includes/class-cods-plugin.php:202
+msgid "You are not allowed to see this."
+msgstr ""
+
+#: includes/class-cods-plugin.php:208
+msgid "No courier settlement imported for this order yet."
+msgstr ""
+
+#: includes/class-cods-plugin.php:218
+msgid "Courier fee"
+msgstr ""
+
+#: includes/class-cods-plugin.php:219
+msgid "Net to you"
+msgstr ""
+
+#: includes/class-cods-plugin.php:223
+msgid "Difference from order total"
+msgstr ""
+
+#: includes/class-cods-plugin.php:227
+msgid "Courier date"
+msgstr ""
+
+#. translators: 1: courier, 2: status, 3: collected amount, 4: fee, 5: net.
+#: includes/class-cods-settlement.php:331
+#, php-format
+msgid "Courier settlement (%1$s): %2$s. Collected %3$s, fee %4$s, net %5$s."
+msgstr ""

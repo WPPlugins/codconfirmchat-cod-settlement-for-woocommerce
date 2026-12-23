@@ -1,0 +1,32 @@
+.cods-wrap .cods-panel{background:#fff;border:1px solid #dcdcde;border-radius:4px;padding:16px 18px;margin:16px 0}
+.cods-wrap .cods-panel h2{margin:18px 0 8px;font-size:15px}
+.cods-wrap .cods-panel h2:first-child{margin-top:0}
+.cods-wrap .cods-muted{color:#646970}
+.cods-wrap .cods-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:14px 0 20px}
+.cods-wrap .cods-card{background:#fff;border:1px solid #dcdcde;border-top:3px solid #c3c4c7;border-radius:4px;padding:12px 14px;box-sizing:border-box}
+.cods-wrap .cods-card__label{color:#50575e;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+.cods-wrap .cods-card__value{font-size:24px;font-weight:600;line-height:1.2;margin:6px 0 2px;color:#1d2327}
+.cods-wrap .cods-card__sub{color:#646970;font-size:12px;min-height:16px}
+.cods-wrap .cods-card--ok{border-top-color:#00a32a}
+.cods-wrap .cods-card--ok .cods-card__value{color:#007017}
+.cods-wrap .cods-card--wait{border-top-color:#dba617}
+.cods-wrap .cods-card--bad{border-top-color:#d63636}
+.cods-wrap .cods-card--bad .cods-card__value{color:#b32d2e}
+.cods-wrap .cods-card--money{border-top-color:#2271b1}
+.cods-wrap .cods-card--money .cods-card__value{color:#135e96}
+.cods-wrap .cods-bad{color:#b32d2e}
+.cods-wrap .cods-note{color:#646970;font-size:12px}
+.cods-wrap .cods-state--matched{color:#007017}
+.cods-wrap .cods-state--mismatch{color:#996800}
+.cods-wrap .cods-state--not_found{color:#b32d2e}
+.cods-wrap .cods-list{margin:0 0 14px;padding-left:18px}
+.cods-wrap .cods-list li{margin:2px 0}
+.cods-wrap .cods-inline{display:flex;gap:4px;align-items:center}
+.cods-wrap .cods-range{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.cods-wrap .cods-sample td,.cods-wrap .cods-sample th{font-size:12px}
+.cods-wrap .cods-order-table{width:100%;border-collapse:collapse}
+.cods-wrap .cods-order-table th{text-align:left;font-weight:600;color:#50575e;padding:3px 0;width:46%}
+.cods-wrap .cods-order-table td{padding:3px 0;text-align:right}
+.rtl .cods-wrap .cods-order-table th{text-align:right}
+.rtl .cods-wrap .cods-order-table td{text-align:left}
+.rtl .cods-wrap .cods-list{padding-left:0;padding-right:18px}
